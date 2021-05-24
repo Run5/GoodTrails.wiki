@@ -7,6 +7,7 @@
 ### User Authentication
 * As a non-registered user (ie never signed up), I should be able to navigate to a sign-up page with a form. The form will ask for a username, email, and password.
 * As a non-authenticated (ie logged out) user, I should be able to navigate to a sign-in page to enter my user name and password.
+* As an authenticated user, I should be able to log out and be redirected to the homepage. 
 ### My Trails
 * As a registered and authenticated user, I should be able to click My Trails in the nav bar and view my collection of trails displayed in a tile format. 
 * I should be able to click on links to filter for ‘Visited Trails’ and ‘Want to Visit Trails’, the default view will show all visited and wanted trails.
