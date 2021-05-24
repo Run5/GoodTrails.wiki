@@ -9,12 +9,12 @@
 * Location (STRING State)
 * Cross-state (BOOLEAN True if trail spans across a border)
 ### User authentication
-* Sign up
-* Sign in
+* Users can sign up.
+* Existing users can log in.
 ### My Trails collection
-* User can create collections of trails.
+* Logged-in users can create collections of trails.
 ### Reviews
-* Logged-in users should be able to leave a review
+* Logged-in users should be able to leave a review.
 ### Trail visited or not
 * Logged-in users should be able to toggle if they have visited a trail.
 
