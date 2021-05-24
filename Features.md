@@ -21,7 +21,7 @@
 # **Bonus Features**
 ### Search by state.
 * Default search feature, users should be able to search by location to find trails from that state.
-### Upvote/Downvote
+### Star Rating
 * Logged-in users should be able to add a star rating (1-5 stars) to a trail (if it has been visited.)
 
 # **Stretch Features**
