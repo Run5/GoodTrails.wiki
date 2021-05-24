@@ -2,7 +2,7 @@
 
 ### View Trails
 * All users (authenticated or not) should be able to view a home page that lists links to US State that contain collections of trails. 
-* All users should be able to click into and view an individual trail page.
+* All users should be able to click into and view an individual trail page '/state/trail/:id'.
 * Logged-in users should be able to toggle whether they’ve visited a trail or not.
 * Logged-in users should be able to toggle whether they WANT to visit a trail or not.
 
