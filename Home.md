@@ -1,5 +1,6 @@
 **Welcome to the GoodTrails wiki!**
-# **MVP features**
+
+# **MVP Features**
 ### Trails
 * Name (STRING)
 * Image
@@ -16,11 +17,14 @@
 * Logged-in users should be able to leave a review
 ### Trail visited or not
 * Logged-in users should be able to toggle if they have visited a trail.
-# **Stretch Features**
+
+# **Bonus Features**
 ### Search by state.
 * Default search feature, users should be able to search by location to find trails from that state.
 ### Upvote/Downvote
 * Logged-in users should be able to up/downvote a trail (if it has been visited.)
+
+# **Stretch Features**
 ### Weather/allergens
 * Would pull weather information based on the location from an API to show current weather conditions.
 ### Nearby attractions
