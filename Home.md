@@ -16,7 +16,7 @@
 * Logged-in users should be able to leave a review
 ### Trail visited or not
 * Logged-in users should be able to toggle if they have visited a trail.
-# **Stretch features**
+# **Stretch Features**
 ### Search by state.
 * Default search feature, users should be able to search by location to find trails from that state.
 ### Upvote/Downvote
