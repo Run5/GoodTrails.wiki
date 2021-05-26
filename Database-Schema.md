@@ -1,4 +1,4 @@
-#Trails Table
+# Trails Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
@@ -15,7 +15,7 @@
   * something
 
 
-#State Table
+# State Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
@@ -26,7 +26,7 @@
 
 * References 
  * 
-#Users Table
+# Users Table
 | Column Name    | Data Type      | Details                 |
 |----------------|----------------|-------------------------|
 | id             | INTEGER        | NOT NULL, PRIMARY KEY   |
@@ -38,7 +38,7 @@
 
 * References 
 
-#Collections Table
+# Collections Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
@@ -51,7 +51,7 @@
 
 * References 
 
-#Reviews Table
+# Reviews Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
