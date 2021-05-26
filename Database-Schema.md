@@ -12,7 +12,7 @@
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References 
-
+ * 
 #State Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -23,7 +23,7 @@
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References 
-
+ * 
 #Users Table
 | Column Name    | Data Type      | Details                 |
 |----------------|----------------|-------------------------|
