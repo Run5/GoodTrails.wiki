@@ -11,8 +11,7 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* References 
-  * something
+* References State
 
 
 # State Table
@@ -24,8 +23,9 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* References 
- * 
+* Referenced by Trails
+
+
 # Users Table
 | Column Name    | Data Type      | Details                 |
 |----------------|----------------|-------------------------|
@@ -36,7 +36,7 @@
 | created_at     | DATETIME       | NOT NULL                |
 | updated_at     | DATETIME       | NOT NULL                |
 
-* References 
+* Referenced by Collections 
 
 # Collections Table
 | Column Name | Data Type | Details               |
@@ -49,7 +49,7 @@
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
 
-* References 
+* References Users, Trails
 
 # Reviews Table
 | Column Name | Data Type | Details               |
