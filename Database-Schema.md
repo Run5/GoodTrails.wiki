@@ -12,7 +12,7 @@
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References 
-  * 
+  * something
 #State Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
