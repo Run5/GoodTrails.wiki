@@ -10,7 +10,8 @@
 | crossState | BOOLEAN   | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
-* State ID References 
+
+* References 
 
 #State Table
 | Column Name | Data Type | Details               |
@@ -20,6 +21,8 @@
 | stateName   | STRING    | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
+
+* References 
 
 #Users Table
 | Column Name    | Data Type      | Details                 |
@@ -31,6 +34,8 @@
 | created_at     | DATETIME       | NOT NULL                |
 | updated_at     | DATETIME       | NOT NULL                |
 
+* References 
+
 #Collections Table
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -41,3 +46,17 @@
 | wantToVisit | BOOLEAN   |                       |
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
+
+* References 
+
+#Reviews Table
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | INTEGER   | NOT NULL, PRIMARY KEY |
+| review      | TEXT      | NOT NULL              |
+| userId      | INTEGER   | NOT NULL, FOREIGN KEY |
+| trailId     | INTEGER   | NOT NULL, FOREIGN KEY |
+| created_at  | DATETIME       | NOT NULL                |
+| updated_at  | DATETIME       | NOT NULL                |
+
+* References 
