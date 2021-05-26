@@ -1,4 +1,6 @@
-# Trails Table
+# Database Schema
+
+# trails
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
@@ -6,58 +8,58 @@
 | img         | STRING    |                       |
 | length      | NUMERIC   | NOT NULL              |
 | difficulty  | DECIMAL   | NOT NULL              |
-| stateID     | INTEGER   | NOT NULL, FOREIGN KEY |
-| crossState | BOOLEAN   | NOT NULL              |
+| state_id     | INTEGER   | NOT NULL, FOREIGN KEY |
+| cross_state | BOOLEAN   | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
 * References State
 
 
-# State Table
+# state
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| stateCode   | STRING    | NOT NULL              |
-| stateName   | STRING    | NOT NULL              |
+| state_code   | STRING    | NOT NULL              |
+| state_name   | STRING    | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* Referenced by Trails
+* Referenced by trails
 
 
-# Users Table
+# users
 | Column Name    | Data Type      | Details                 |
 |----------------|----------------|-------------------------|
 | id             | INTEGER        | NOT NULL, PRIMARY KEY   |
 | username       | STRING         | NOT NULL, UNIQUE        |
 | email          | STRING         | NOT NULL, INDEX, UNIQUE |
-| hashedPassword | STRING, BINARY | NOT NULL                |
+| hashed_password | STRING, BINARY | NOT NULL                |
 | created_at     | DATETIME       | NOT NULL                |
 | updated_at     | DATETIME       | NOT NULL                |
 
-* Referenced by Collections 
+* Referenced by collections 
 
-# Collections Table
+# collections
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
-| userId      | INTEGER   | NOT NULL, FOREIGN KEY |
-| trailId     | INTEGER   | NOT NULL, FOREIGN KEY |
+| user_id      | INTEGER   | NOT NULL, FOREIGN KEY |
+| trail_id     | INTEGER   | NOT NULL, FOREIGN KEY |
 | visited     | BOOLEAN   |                       |
-| wantToVisit | BOOLEAN   |                       |
+| want_to_visit | BOOLEAN   |                       |
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
 
-* References Users, Trails
+* References users, trails
 
-# Reviews Table
+# reviews
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
 | review      | TEXT      | NOT NULL              |
-| userId      | INTEGER   | NOT NULL, FOREIGN KEY |
-| trailId     | INTEGER   | NOT NULL, FOREIGN KEY |
+| user_id      | INTEGER   | NOT NULL, FOREIGN KEY |
+| trail_id     | INTEGER   | NOT NULL, FOREIGN KEY |
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
 
