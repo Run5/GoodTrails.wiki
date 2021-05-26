@@ -13,10 +13,10 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* References State
+* References state.id
 
 
-# state
+# states
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
@@ -25,8 +25,7 @@
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
 
-* Referenced by trails
-
+* Referenced by trails.state_id
 
 # users
 | Column Name    | Data Type      | Details                 |
@@ -38,7 +37,7 @@
 | created_at     | DATETIME       | NOT NULL                |
 | updated_at     | DATETIME       | NOT NULL                |
 
-* Referenced by collections 
+* Referenced by collections.user_id 
 
 # collections
 | Column Name | Data Type | Details               |
@@ -51,7 +50,7 @@
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
 
-* References users, trails
+* References users.id, trails.id
 
 # reviews
 | Column Name | Data Type | Details               |
@@ -63,4 +62,4 @@
 | created_at  | DATETIME       | NOT NULL                |
 | updated_at  | DATETIME       | NOT NULL                |
 
-* References 
+* References users.id, trails.id
