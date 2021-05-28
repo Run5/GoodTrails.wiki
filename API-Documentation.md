@@ -10,8 +10,8 @@
 ### ```/api/state```
 * GET
 ### ```/api/trails/23/reviews```
-* POST
 * GET
+* POST
 * PUT/PATCH
 * DELETE
 
