@@ -1,53 +1,53 @@
 # Routes
 ## Front End Routes
 
-### /
+### ```/```
 * GET
 * Home route will display an ability to browse trails by State (TBD dropdown or text links)
 * Displays a link to log in or sign up page. 
 
-### /login
+### ```/login```
 * GET
 
-### /register
+### ```/register```
 * GET
 
-### /trails/:id
+### ```/trails/:id```
 * GET
 * Includes call to post a new review
 
-### /states/:state-code
+### ```/states/:state-code```
 * GET
 
-### /users/:id
+### ```/users/:id```
 * GET
 * Login redirects to here
 * Displays name 
 * Contains button link to /mytrails
 
-### /mytrails
+### ```/mytrails```
 * GET
 * A collection of trails for each logged in user.
 
 
 ## API Routes
-### /api/trails/23
+### ```/api/trails/23```
 * GET
 * POST
 * PUT/PATCH
-### /api/mytrails/visited
+### ```/api/mytrails/visited```
 * GET  (display only)
-### /api/mytrails/interested
+### ```/api/mytrails/interested```
 * GET  (display only)
-### /api/state
+### ```/api/state```
 * GET
-### /api/trails/23/reviews
+### ```/api/trails/23/reviews```
 * POST
 * GET
 * PUT/PATCH
 * DELETE
 
-### /api/users/login
+### ```/api/users/login```
 * POST
-### /api/users/register
+### ```/api/users/register```
 * POST
