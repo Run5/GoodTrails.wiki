@@ -5,10 +5,10 @@
 |-------------|-----------|-----------------------|
 | id          | INTEGER   | NOT NULL, PRIMARY KEY |
 | name        | STRING    | NOT NULL              |
-| img         | STRING    |                       |
+| description | STRING    |                       |
 | length      | NUMERIC   | NOT NULL              |
 | difficulty  | DECIMAL   | NOT NULL              |
-| state_id     | INTEGER   | NOT NULL, FOREIGN KEY |
+| state_id    | INTEGER   | NOT NULL, FOREIGN KEY |
 | cross_state | BOOLEAN   | NOT NULL              |
 | created_at  | DATETIME  | NOT NULL              |
 | updated_at  | DATETIME  | NOT NULL              |
