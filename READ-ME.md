@@ -3,7 +3,7 @@
  
 ## Technologies used  (edit)
  * JavaScript
- * Node.js
+ * Node.js (Sequelize ORM)
  * Express.js
  * Heroku
  * JQuery
