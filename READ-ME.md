@@ -1,6 +1,6 @@
 ## Good Trails
- * Where users have the ability to search popular and exciting trails by State.
-  *  
+ * A Good Reads Clone which focuses on locating popular Trails in each state for novice or expert level Hikers to find there next adventure. 
+  
 
 
  ##How to start development environment
