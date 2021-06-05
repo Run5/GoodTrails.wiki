@@ -1,6 +1,5 @@
 ## Good Trails
  # A Good Reads Clone which focuses on locating popular Trails in each state for novice or expert level Hikers to find there next adventure. (edit)
-## Link to Wiki docs
   * [Features](https://github.com/Run5/GoodTrails/wiki/Features) 
 ## Technologies used  (edit)
  * JavaScript
