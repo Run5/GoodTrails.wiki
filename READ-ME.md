@@ -6,6 +6,8 @@
  * Node.js
  * Express.js
  * Heroku
+ * JQuery
+ * Pug
 
 
  ### Users will have the ability to sign-up (edit)
