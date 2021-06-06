@@ -1,5 +1,5 @@
 # Good Trails
-A Goodreads.com Clone which focuses on locating popular Trails in each state . Whether you're a novice or expert level hiker, Good Trails is the place for you to keep track of your past adventures and/or upcoming desires.
+A Goodreads.com clone which focuses on locating popular Trails in each state . Whether you're a novice or expert level hiker, GoodTrails is the place for you to keep track of your past adventures and/or upcoming desires.
   * [GoodTrails](https://good-trails.herokuapp.com/)
   * [Features](https://github.com/Run5/GoodTrails/wiki/Features) 
 
