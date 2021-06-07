@@ -33,6 +33,8 @@
 
 ### ```/api/users/login```
 * POST
+  * This route will authenticate a user by comparing credentials provided with those stored in the database and redirect them to the landing page 
 
 ### ```/api/users/register```
 * POST
+  * This route will register a new user based on the information provided and redirect them to the landing page
