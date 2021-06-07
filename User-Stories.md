@@ -20,6 +20,7 @@
 ### My Trails
 * As a registered and authenticated user, I should be able to click My Trails in the navbar and view my collection of trails displayed in a tile format. 
 * I should be able to click on links to filter for ‘Visited Trails’ and ‘Want to Visit Trails’, the default view will show all visited and wanted trails.
+* As a registered and authenticated user, I should be able to read, edit and remove trails that I have visited, trails I am interested in visiting, and all trails in my collection of trails. 
 
 ### Reviews
 * Each individual trail page will display authenticated-user reviews. As an authenticated user, I should be able to leave a text review as well as edit and delete my review.
